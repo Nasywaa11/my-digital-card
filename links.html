@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Links</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="card-container">
+        <header class="card-header">
+            <h1 class="name">My Links</h1>
+            <h2 class="role">Connect with me</h2>
+        </header>
+
+        <main class="card-body">
+            <div class="links-list">
+                <a href="#" class="link-item">GitHub</a>
+                <a href="#" class="link-item">LinkedIn</a>
+                <a href="#" class="link-item">Twitter</a>
+                <a href="#" class="link-item">Portfolio</a>
+            </div>
+
+            <a href="index.html" class="nav-button">Back to Home</a>
+        </main>
+
+        <footer class="card-footer">
+            <p>&copy; <span id="year"></span> My Digital Card. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+</body>
+
+</html>
